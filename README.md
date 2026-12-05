@@ -2,6 +2,8 @@
 
 **Education technologist & writer** — I build the quiet systems that keep schools running.
 
+I'm the creator of **[School Guardian 360](https://schoolguardian360.com/about)** and founder of **[TeachConnect](https://teachconnect.ng/founder)**.
+
 I work at the seam between education and software: timetabling, parent
 communication, school-gate logistics, and SMS messaging infrastructure built for
 low-bandwidth, high-trust environments. Based between Benin City 🇳🇬 and Porto
