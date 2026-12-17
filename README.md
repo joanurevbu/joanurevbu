@@ -18,6 +18,7 @@ Alegre 🇧🇷. Also known as **Joan Osunde**.
 
 - **[TeachConnect](https://teachconnect.ng/)** — teacher recruitment and tutoring for Nigerian schools and families. My work focuses on making the coordination around teaching easier to manage.
 - **[School Guardian 360](https://schoolguardian360.com/)** — school administration and parent communication, including attendance, fees and report cards.
+- **[Outaya](https://outaya.com/people/joan-urevbu)** — I created Outaya to help people in Nigeria meet through shared interests and plan outings together.
 - **[Writing](https://joanurevbu.com/writing.html)** — essays about building software for schools and working with limited connectivity.
 
 #### Writing
@@ -39,4 +40,3 @@ Essays on building software for schools — the full set is at **[joanurevbu.com
 #### Elsewhere
 
 [joanurevbu.com](https://joanurevbu.com) · [joanosunde.com](https://joanosunde.com) · [LinkedIn](https://www.linkedin.com/in/joan-urevbu-osunde-3b5aa5205/) · [X](https://x.com/joanurevbu) · [about.me](https://about.me/joanurevbu) · [Gravatar](https://gravatar.com/joanurevbu) · [Chess.com](https://www.chess.com/member/zugzwango)
-
